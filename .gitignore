@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Local work products / secrets
+.env
+gh_token.txt
+*.token
+*.secret
+.tmp/
+_work/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
